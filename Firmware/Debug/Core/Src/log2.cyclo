@@ -1,0 +1,12 @@
+../Core/Src/log2.c:29:6:LOG2A_Init	1
+../Core/Src/log2.c:35:6:LOG2A_Trigger	1
+../Core/Src/log2.c:44:6:LOG2A_Clear	1
+../Core/Src/log2.c:53:9:LOG2A_IsFull	1
+../Core/Src/log2.c:58:10:LOG2A_GetCount	1
+../Core/Src/log2.c:63:6:LOG2A_GetDumpInfo	3
+../Core/Src/log2.c:83:6:LOG_Test_ADC_Noise	4
+../Core/Src/log2.c:99:6:LOG_Test_Encoder_Wrap	4
+../Core/Src/log2.c:115:6:LOG_Test_OpenLoop_FOC	4
+../Core/Src/log2.c:136:6:LOG_Test_Alignment	4
+../Core/Src/log2.c:157:6:LOG_Test_ClosedLoop_FOC	4
+../Core/Src/log2.c:179:6:LOG_Test_DWT_Profile	4

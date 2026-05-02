@@ -1,0 +1,16 @@
+../Core/Src/foc2.c:107:6:FOC_Update_VBUS	0	static
+../Core/Src/foc2.c:155:6:FOC_Read_Currents	0	static
+../Core/Src/foc2.c:197:6:FOC_Trigger_Angle	4	static
+../Core/Src/foc2.c:223:6:FOC_Update_Angle	4	static
+../Core/Src/foc2.c:284:6:FOC_Calculate_Speed	0	static
+../Core/Src/foc2.c:373:6:FOC_Clarke_Park	0	static
+../Core/Src/foc2.c:403:6:FOC_Inverse_Park	0	static
+../Core/Src/foc2.c:446:6:FOC_SVPWM	0	static
+../Core/Src/foc2.c:508:6:FOC_Update_PWM	0	static
+../Core/Src/foc2.c:540:6:FOC_Open_Loop_Test	0	static
+../Core/Src/foc2.c:572:6:FOC_Init	24	static
+../Core/Src/foc2.c:674:6:FOC_Align_Sensor	4	static
+../Core/Src/foc2.c:788:6:FOC_ADC_Calibration	0	static
+../Core/Src/foc2.c:839:6:FOC_PI_Controller	0	static
+../Core/Src/foc2.c:893:6:FOC_Speed_PI_Controller	0	static
+../Core/Src/foc2.c:963:6:FOC_Routine	16	static
